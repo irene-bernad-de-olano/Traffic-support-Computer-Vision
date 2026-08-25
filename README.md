@@ -115,8 +115,7 @@ Output of the "Road Lines" cell (the lane-triangle detection built on top of the
 | | |
 |---|---|
 | ![Road 1](assets/lane-detection-road1.png) | ![Road 2](assets/lane-detection-road2.png) |
-| ![Road 3](assets/lane-detection-road3.png) | !
-[Road 5](assets/lane-detection-road5.png) | 
+| ![Road 3](assets/lane-detection-road3.png) | ![Road 5](assets/lane-detection-road5.png) |
 
 ### Cars per lane, on video
 
